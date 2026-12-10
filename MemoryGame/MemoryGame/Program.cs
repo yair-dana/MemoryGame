@@ -10,3 +10,4 @@ namespace MemoryGame
         }
     }
 }
+// QA test-only (PR 53173 M1)
